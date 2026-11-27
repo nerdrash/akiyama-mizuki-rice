@@ -8,6 +8,11 @@ and the [Noctalia](https://github.com/noctalia-dev/noctalia) shell.
 ![Desktop screenshot](assets/screenshot.png)
 -->
 
+<p align="center">
+  <img src="assets/main-desktop.png" width="49%">
+  <img src="assets/noctalia-card.png" width="49%">
+</p>
+
 ## What's inside
 
 | Path | What it is |
