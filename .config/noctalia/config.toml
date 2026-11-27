@@ -1,0 +1,8 @@
+
+[shell.shadow]
+alpha = 0
+
+[widget.launcher]
+custom_image = "/home/nerdrash/Pictures/Icons/fedora-white.png"
+custom_image_colorize = true
+color = "primary"
